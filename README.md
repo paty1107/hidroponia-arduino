@@ -145,5 +145,4 @@ tempo_ms,tensao_ph,ph,ec_us_cm,tds_ppm,status
 ## 👥 Equipe
 
 - **Patrícia da Silva Carvalho**: estudante de Engenharia de Computação · [LinkedIn](https://www.linkedin.com/in/patr%C3%ADcia-da-silva-carvalho-bba630220/) · [GitHub](https://github.com/paty1107)
-- **Joaquim Bulhões**: estudante
 - **Prof. Gilson Amorim Carvalho**: orientador
